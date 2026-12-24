@@ -17,7 +17,7 @@ bun install --frozen-lockfile
 bun run dev
 ```
 
-Open **http://127.0.0.1:5173**. No environment variables, accounts, API keys, sibling repositories, model downloads, or external font services are needed after dependency installation. The ready-to-use 1.5 MB GLB is in `public/models/`.
+Open **http://127.0.0.1:5173**. No environment variables, accounts, API keys, sibling repositories, model downloads, or external font services are needed after dependency installation. The ready-to-use 0.3 MB GLB is in `public/models/`, meshopt-compressed (`bun run compress:model`; `prepare:model` compresses as it builds).
 
 ```sh
 bun run typecheck       # TypeScript checks, including conversion scripts

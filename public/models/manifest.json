@@ -38,8 +38,8 @@
   },
   "runtime": {
     "file": "teeth.glb",
-    "bytes": 1518540,
-    "sha256": "89a1074b0806eb41c318d38c78a269134c5070be7b90cb2f93ab2de7d35ec239"
+    "bytes": 349528,
+    "sha256": "da2f9d36edf1a417bc14b83693bd64ccb22b5b6400c50842cd7700e31ca57b0e"
   },
   "structures": [
     {

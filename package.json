@@ -12,6 +12,7 @@
     "test": "bun test",
     "preview": "bun --bun vite preview --host 127.0.0.1",
     "prepare:model": "bun scripts/prepare-model.ts",
+    "compress:model": "bun scripts/compress-model.ts",
     "verify:model": "bun scripts/verify-model.ts",
     "format": "bun --bun prettier --write src scripts tests vite.config.ts tsconfig.json package.json",
     "format:check": "bun --bun prettier --check src scripts tests vite.config.ts tsconfig.json package.json"
@@ -28,6 +29,8 @@
   },
   "devDependencies": {
     "@gltf-transform/core": "4.5.0",
+    "@gltf-transform/extensions": "4.5.0",
+    "@gltf-transform/functions": "4.5.0",
     "@tailwindcss/vite": "4.1.18",
     "@types/bun": "1.4.2",
     "@types/react": "19.2.18",
@@ -35,6 +38,7 @@
     "@types/three": "0.186.0",
     "@vitejs/plugin-react": "6.1.1",
     "fflate": "0.8.3",
+    "meshoptimizer": "1.1.1",
     "prettier": "3.9.8",
     "tailwindcss": "4.1.18",
     "typescript": "7.0.2",
